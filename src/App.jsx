@@ -5,9 +5,10 @@ function App() {
 
   return (
    <>
-    <StudentProfile />
+    <StudentProfile name="Sujeeth" email="sujeeth@gmail.com" isPresent="true" />
+    <StudentProfile name="Sujeeththan" email='sujee@gmail.com' />
    </>
   )
-}
+} 
 
 export default App;
